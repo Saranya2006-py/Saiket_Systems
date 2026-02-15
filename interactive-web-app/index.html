@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Task Manager</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Task Manager</h1>
+</header>
+
+<div class="container">
+
+    <!-- Task Form -->
+    <div class="card">
+        <h2>Add New Task</h2>
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter task..." required>
+
+            <select id="priority">
+                <option value="Low">Low Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="High">High Priority</option>
+            </select>
+
+            <button type="submit" class="btn">Add Task</button>
+        </form>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search tasks...">
+        <select id="filter">
+            <option value="all">All</option>
+            <option value="completed">Completed</option>
+            <option value="pending">Pending</option>
+        </select>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p>Total Tasks: <span id="total">0</span></p>
+        <p>Completed: <span id="completed">0</span></p>
+        <p>Pending: <span id="pending">0</span></p>
+    </div>
+
+    <!-- Task List -->
+    <div id="taskList"></div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

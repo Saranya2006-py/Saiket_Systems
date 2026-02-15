@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: #0d1b2a;
+  color: white;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #00b4d8;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+/* Product Section */
+.product-container {
+  display: flex;
+  gap: 50px;
+  padding: 60px 10%;
+  background: white;
+}
+
+.product-image img {
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product-details h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 26px;
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+.description {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.rating {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.options {
+  margin: 10px 0;
+}
+
+select {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #00b4d8;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0077b6;
+}
+
+.buy {
+  background: #e63946;
+  margin-left: 10px;
+}
+
+.buy:hover {
+  background: #b5172e;
+}
+
+/* Extra Info */
+.extra-info {
+  padding: 40px 10%;
+}
+
+.extra-info h2 {
+  margin-bottom: 15px;
+  color: #0d1b2a;
+}
+
+.extra-info ul {
+  margin-left: 20px;
+  line-height: 1.8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0d1b2a;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .product-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-image img {
+    width: 250px;
+  }
+}

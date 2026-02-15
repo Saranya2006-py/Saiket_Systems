@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page | ShopNow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2 class="logo">ShopNow</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<section class="product-container">
+
+  <!-- Product Image -->
+  <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Product">
+  </div>
+
+  <!-- Product Details -->
+  <div class="product-details">
+    <h1>Smartphone X Pro</h1>
+    <p class="price">₹24,999</p>
+    <p class="description">
+      Smartphone X Pro features a powerful processor, stunning display, long-lasting battery,
+      and advanced camera system. Perfect for everyday use and productivity.
+    </p>
+
+    <div class="rating">
+      ⭐⭐⭐⭐☆ (4.2/5)
+    </div>
+
+    <div class="options">
+      <label>Color:</label>
+      <select>
+        <option>Black</option>
+        <option>Blue</option>
+        <option>Silver</option>
+      </select>
+    </div>
+
+    <div class="options">
+      <label>Storage:</label>
+      <select>
+        <option>128 GB</option>
+        <option>256 GB</option>
+        <option>512 GB</option>
+      </select>
+    </div>
+
+    <button class="btn" onclick="addToCart()">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+  </div>
+
+</section>
+
+<section class="extra-info">
+  <h2>Product Specifications</h2>
+  <ul>
+    <li>Display: 6.5-inch AMOLED</li>
+    <li>Processor: Octa-core 3.0 GHz</li>
+    <li>Battery: 5000 mAh</li>
+    <li>Camera: 64 MP + 12 MP + 5 MP</li>
+    <li>Operating System: Android 14</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 ShopNow. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

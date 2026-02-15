@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Contact Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-header">
+        <h1>Contact Us</h1>
+        <p>Please fill out the form below. All required fields must be completed.</p>
+    </div>
+
+    <form action="#" method="post" class="contact-form">
+
+        <!-- Full Name -->
+        <div class="form-group">
+            <label for="fullname">Full Name *</label>
+            <input 
+                type="text" 
+                id="fullname" 
+                name="fullname"
+                placeholder="Enter your full name"
+                required
+                minlength="3"
+            >
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email"
+                placeholder="example@email.com"
+                required
+            >
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input 
+                type="tel" 
+                id="phone" 
+                name="phone"
+                placeholder="10 digit number"
+                pattern="[0-9]{10}"
+                required
+            >
+            <small>Enter 10 digit phone number</small>
+        </div>
+
+        <!-- Gender -->
+        <div class="form-group">
+            <label>Gender *</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <div class="form-group">
+            <label>Services Interested In *</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="service" value="web-design"> Web Design</label>
+                <label><input type="checkbox" name="service" value="development"> Development</label>
+                <label><input type="checkbox" name="service" value="seo"> SEO</label>
+                <label><input type="checkbox" name="service" value="marketing"> Digital Marketing</label>
+            </div>
+        </div>
+
+        <!-- Budget -->
+        <div class="form-group">
+            <label for="budget">Project Budget *</label>
+            <select id="budget" name="budget" required>
+                <option value="">-- Select Budget Range --</option>
+                <option value="1000">$500 - $1000</option>
+                <option value="2000">$1000 - $3000</option>
+                <option value="5000">$3000 - $5000</option>
+                <option value="10000">$5000+</option>
+            </select>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea 
+                id="message" 
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+            ></textarea>
+        </div>
+
+        <!-- Terms & Conditions (FIXED ALIGNMENT) -->
+        <div class="form-group terms-group">
+            <label class="terms-label">
+                <input type="checkbox" required>
+                <span>I agree to the Terms and Conditions *</span>
+            </label>
+        </div>
+
+        <!-- Buttons -->
+        <div class="form-group button-group">
+            <button type="submit" class="btn-submit">Submit Form</button>
+            <button type="reset" class="btn-reset">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>

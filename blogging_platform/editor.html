@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Blog Post</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Create / Edit Post</h1>
+    <a href="index.html" class="btn">Back to Home</a>
+</header>
+
+<div class="container">
+    <form id="postForm">
+        <input type="hidden" id="postId">
+
+        <label>Title</label>
+        <input type="text" id="title" required>
+
+        <label>Author</label>
+        <input type="text" id="author" required>
+
+        <label>Content</label>
+        <textarea id="content" rows="10" required></textarea>
+
+        <label>Status</label>
+        <select id="status">
+            <option value="draft">Draft</option>
+            <option value="published">Published</option>
+        </select>
+
+        <button type="submit" class="btn">Save Post</button>
+    </form>
+</div>
+
+<script src="js/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Navigation Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+    <nav class="navbar">
+        <div class="logo">WebBrand</div>
+
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+
+            <li class="dropdown">
+                <a href="#services">Services ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">Development</a></li>
+                    <li><a href="#">SEO</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
+        </ul>
+
+        <!-- Hamburger -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= SECTIONS ================= -->
+
+<section id="home" class="section hero">
+    <h1>Modern & Professional Navigation</h1>
+    <p>Fully responsive navigation menu built using HTML & CSS.</p>
+    <a href="#about" class="btn-primary">Explore More</a>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        We build clean and modern websites with user-friendly navigation.
+        Our goal is to create professional digital experiences.
+    </p>
+</section>
+
+<section id="services" class="section light">
+    <h2>Our Services</h2>
+    <p>We provide design, development, and optimization solutions.</p>
+</section>
+
+<section id="portfolio" class="section">
+    <h2>Portfolio</h2>
+    <p>Here you can showcase your previous projects and achievements.</p>
+</section>
+
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p>Email: contact@webbrand.com</p>
+</section>
+
+<footer>
+    <p>© 2026 WebBrand. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
